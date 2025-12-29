@@ -1,0 +1,26 @@
+{
+    "name": "unist-util-visit",
+    "version": "1.0.0",
+    "description": "",
+    "type": "module",
+    "main": "index.js",
+    "scripts": {
+        "test": "bunx vitest run",
+        "test:watch": "bunx vitest"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "packageManager": "pnpm@10.26.1",
+    "devDependencies": {
+        "@types/node": "^25.0.3",
+        "remark-parse": "^11.0.0",
+        "remark-stringify": "^11.0.0",
+        "unified": "^11.0.5",
+        "unist-util-visit": "^5.0.0",
+        "vitest": "^4.0.16"
+    },
+    "dependencies": {
+        "rp-utils": "github:rogerpence/rp-utils"
+    }
+}
