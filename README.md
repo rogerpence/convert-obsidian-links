@@ -20,7 +20,7 @@ Obsidian specifies image links one of six ways:
 
 ```
 ![[vacation_photo.png]]
-![[vacation_photo.png||500]]
+![[vacation_photo.png|500]]
 ![[vacation_photo.png|500x300]]
 ![[vacation_photo.png|A sunset view over the mountains]]
 ![[vacation_photo.png|A sunset view over the mountains|500]]
